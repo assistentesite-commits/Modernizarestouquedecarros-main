@@ -5,13 +5,9 @@ import { fileURLToPath, URL } from 'node: .url'
 
 export default defineConfig({
   base: '/Modernizarestouquedecarros-main/',
-  plugins: [
-    react(),
-    tailwindcss(),
-  ],
-  resolve: {
-    alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url)),
-    },
+  build: {
+    outDir: 'docs',
   },
+  plugins: [react(), tailwindcss()],
 })
+
